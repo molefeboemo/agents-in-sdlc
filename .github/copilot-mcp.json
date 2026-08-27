@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "impact MCP": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.impact.com/mcp",
+        "--static-oauth-client-info",
+        "{\"client_id\":\"mcp-impact-claude\"}",
+        "--static-oauth-client-metadata",
+        "{\"scope\":\"offline_access mcp:read mcp:write\",\"redirect_uris\":[\"http://localhost/oauth/callback\"],\"token_endpoint_auth_method\":\"none\"}"
+      ],
+      "env": {}
+    }
+  }
+}
